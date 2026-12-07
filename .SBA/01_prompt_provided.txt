@@ -1,0 +1,2 @@
+Am an IT Support specialist and i want to write a short email to users in my company explaining to them how to connect their laptops to an office printer. Employees use windows 11 and the office printer is HP. Employees connect laptops to the printer via company wi-fi, need to install printer drivers and each department has its own printer .The emails must be detailed, step-by step instruction using simple format.
+

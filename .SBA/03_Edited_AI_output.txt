@@ -1,0 +1,98 @@
+IT Instructions: How to Connect laptops to Your Department's HP Printer. 
+
+ 
+
+Hello Team, 
+
+The IT Support Team has prepared the following guide to help you connect your Windows 11 laptop to your department's HP office printer using the company Wi-Fi network. 
+
+Please follow the steps below: 
+
+Step 1: Connect to the Company Wi-Fi 
+
+Turn on your laptop. 
+
+Click the Wi-Fi icon on your taskbar. 
+
+Select the company Wi-Fi network. 
+
+Ensure you are successfully connected to the company network. 
+
+Step 2: Identify Your Department's HP Printer 
+
+Confirm the name and model of the HP printer assigned to your department. 
+
+Make sure you select your department's printer, as each department has a designated printer. 
+
+Step 3: Download and Install the HP Printer Driver 
+
+Open Microsoft Edge or your preferred web browser. 
+
+Visit the official HP Support website: https://support.hp.com. 
+
+Enter your printer's model number in the search box. 
+
+Select your printer from the search results. 
+
+Choose Windows 11 as your operating system. 
+
+Download the recommended printer driver or HP printer software. 
+
+Open the downloaded file and follow the on-screen instructions to complete the installation. 
+
+Step 4: Add the HP Printer to Your Laptop 
+
+Click the Windows Start button. 
+
+Open Settings. 
+
+Select Bluetooth & devices. 
+
+Click Printers & scanners. 
+
+Select Add device. 
+
+Wait for Windows to search for available printers. 
+
+Locate your department's HP printer. 
+
+Click Add device next to the correct printer. 
+
+Wait for Windows to complete the installation. 
+
+Step 5: Print a Test Page 
+
+Go to Settings. 
+
+Select Bluetooth & devices. 
+
+Open Printers & scanners. 
+
+Select your department's HP printer. 
+
+Click Printer properties. 
+
+Select Print Test Page. 
+
+Confirm that the test page prints successfully. 
+
+Troubleshooting 
+
+If you experience any connection issues: 
+
+Confirm that your laptop is connected to the company Wi-Fi. 
+
+Verify that you selected the correct departmental printer. 
+
+Check that the correct HP printer driver is installed. 
+
+Restart your laptop and try connecting again. 
+
+If the printer does not appear, contact the IT Support Team for assistance. 
+
+Thank you for your cooperation. 
+
+Best regards, 
+
+IT Support Team 
+
